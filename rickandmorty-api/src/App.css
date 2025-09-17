@@ -1,0 +1,27 @@
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.content {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.textHomePage{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

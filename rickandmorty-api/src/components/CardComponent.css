@@ -1,0 +1,39 @@
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 10px;
+  text-align: center;
+  cursor: pointer;
+    padding-top: calc(var(--navbar-height, 80px) + 20px);
+}
+
+.card {
+  border: 1px solid black;
+  border-radius: 30px;
+  background-color: whitesmoke;
+  margin: 10px;
+  padding: 10px;
+}
+
+.imageCard {
+  width: 200px;
+  height: auto;
+  padding: 10px;
+}
+
+.selectionButton {
+  display: flex;
+  margin: 10px;
+  width: 30%;
+}
+.selectionButton button {
+  margin: 30px;
+}
+
+.optionPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}/*# sourceMappingURL=CardComponent.css.map */

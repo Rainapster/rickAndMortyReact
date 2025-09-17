@@ -1,0 +1,29 @@
+.navbarLogo{
+    width: auto;
+    height: 50px;
+}
+.navBar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 80px;
+    width: 100%;
+    background-color: #242424
+}
+.navBar a {
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  transition: color 150ms ease;
+}
+
+.navBar .text-white {
+  color: #ffffff;
+}
+
+.navBar .text-red {
+  color: #e11;
+}
